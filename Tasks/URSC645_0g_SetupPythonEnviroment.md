@@ -14,7 +14,7 @@ Since python is open source, you have to manage the environments yourself. **Min
 2. Run the installer setup
 - Depending on the installation you might be asked to choose from different setups.
 
-- Run the installer setup locally; select **Just Me** choice to avoid the need for administrator privileges.
+- Run the installer setup with 'Run by administrator' to avoid auto deletion by administrator setting.
 
 - Leave the default folder path. For your information, the default path is
 
