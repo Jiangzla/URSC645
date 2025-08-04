@@ -90,7 +90,7 @@ To run python in Visual Studio code requires installing Python. If you have foll
 [How to manage extensions](https://code.visualstudio.com/docs/editor/extension-marketplace)
 - Python Extension
 - Jupyter Extension
-- GitHub Copilot (now free)
+- GitHub Copilot (now limited access, but free after education verification in GitHub, upload the aggie card photo)
 - Code Spell Checker
 - vscode-pdf
 
